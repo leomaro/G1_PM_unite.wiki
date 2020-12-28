@@ -1,5 +1,5 @@
-## Wilkommen zur u:nite Wiki!
-Mit diesem Link kommst du zu unserer Webseite: 
+Welcome to the G1_PM_unite wiki!
+
 ## Arbeitsaufteilung
 
 Startseite coding und Design: Tobias
@@ -9,8 +9,8 @@ Startseite Texte:
 Unterseiten:
  - moodle:
  - uspace:
- - ufind:
- - webmail:
+ - ufind: 
+ - webmail: Tobias
  - about us:
 
 Contribution guidelines:
