@@ -4,7 +4,7 @@ Mit diesem Link kommst du zu unserer Webseite: https://leomaro.github.io/G1_PM_u
 
 ## Arbeitsaufteilung
 
-Vorraussichtliche Deadline und nächste Besprechung: Montag 4.1.2012, 14:00
+Voraussichtliche Deadline und nächste Besprechung: Montag 4.1.2012, 14:00
 
 Coding und Design Basis: Tobias, Johannes
 
@@ -15,8 +15,8 @@ Unterseiten Texte:
  - uspace: Leonora
  - ufind: Leonora
  - webmail: Tobias
- - about us: Manuel
+ - about us: Michael
 
-Contribution guidelines, Wiki: Manuel
+Wiki: Manuel
 
 
