@@ -1,5 +1,5 @@
-Welcome to the G1_PM_unite wiki!
-
+## Wilkommen zur u:nite Wiki!
+Mit diesem Link kommst du zu unserer Webseite: 
 ## Arbeitsaufteilung
 
 Startseite coding und Design: Tobias
