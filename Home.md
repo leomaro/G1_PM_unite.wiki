@@ -4,17 +4,17 @@ Mit diesem Link kommst du zu unserer Webseite: https://leomaro.github.io/G1_PM_u
 
 ## Arbeitsaufteilung
 
-Coding und Design: Tobias, Johannes(Teil Startseite Google Kalender und Forumsbeiträge)
+Coding und Design Basis: Tobias, Johannes
 
-Startseite Texte:
+Startseite: Johannes(Teil Startseite Google Kalender und Forumsbeiträge)
 
 Unterseiten Texte:
  - moodle: Michael
- - uspace: Johannes
+ - uspace: Leonora
  - ufind: Leonora
  - webmail: Tobias
  - about us: Manuel
 
-Contribution guidelines, Wiki :Manuel
+Contribution guidelines, Wiki: Manuel
 
 
