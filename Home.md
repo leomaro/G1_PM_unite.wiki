@@ -13,7 +13,7 @@ Unterseiten:
  - uspace: Johannes
  - ufind: Leonora
  - webmail: Tobias
- - about us: Manuel
+ - about us: 
 
 Contribution guidelines, Wiki :Manuel
 
