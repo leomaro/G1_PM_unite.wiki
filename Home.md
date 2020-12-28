@@ -1,4 +1,6 @@
-Welcome to the G1_PM_unite wiki!
+## Willkommen zur u:nite Wiki!
+
+Mit diesem Link kommst du zu unserer Webseite: https://leomaro.github.io/G1_PM_unite/
 
 ## Arbeitsaufteilung
 
