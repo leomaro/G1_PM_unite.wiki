@@ -15,8 +15,6 @@ Unterseiten:
  - webmail: Tobias
  - about us: Manuel
 
-Contribution guidelines:
-
-Wiki :Manuel
+Contribution guidelines, Wiki :Manuel
 
 
