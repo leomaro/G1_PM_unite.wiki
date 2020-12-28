@@ -4,6 +4,8 @@ Mit diesem Link kommst du zu unserer Webseite: https://leomaro.github.io/G1_PM_u
 
 ## Arbeitsaufteilung
 
+Vorraussichtliche Deadline und nächste Besprechung: Montag 4.1.2012, 14:00
+
 Coding und Design Basis: Tobias, Johannes
 
 Startseite: Johannes(Teil Startseite Google Kalender und Forumsbeiträge)
