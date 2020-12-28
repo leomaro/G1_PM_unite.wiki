@@ -7,8 +7,8 @@ Startseite coding und Design: Tobias, Johannes
 Startseite Texte:
 
 Unterseiten:
- - moodle: Johannes oder Michael
- - uspace: Johannes oder Michael
+ - moodle: Michael
+ - uspace: Johannes
  - ufind: Leonora
  - webmail: Tobias
  - about us: Manuel
