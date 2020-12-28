@@ -1,6 +1,6 @@
 Welcome to the G1_PM_unite wiki!
 
-# Arbeitsaufteilung
+## Arbeitsaufteilung
 Startseite coding:
 Startseite Texte:
 Unterseiten:
