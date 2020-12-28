@@ -15,6 +15,6 @@ Unterseiten:
 
 Contribution guidelines:
 
-Wiki (?):
+Wiki :Manuel
 
 
