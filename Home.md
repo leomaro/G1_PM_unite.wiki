@@ -4,7 +4,7 @@ Mit diesem Link kommst du zu unserer Webseite: https://leomaro.github.io/G1_PM_u
 
 ## Arbeitsaufteilung
 
-Coding und Design: Tobias, Johannes
+Coding und Design: Tobias, Johannes(Teil Startseite Google Kalender und Forumsbeiträge)
 
 Startseite Texte:
 
