@@ -6,17 +6,17 @@ Mit diesem Link kommst du zu unserer Webseite: https://leomaro.github.io/G1_PM_u
 
 Voraussichtliche Deadline und nächste Besprechung: Montag 4.1.2012, 14:00
 
-Coding und Design Basis: Tobias, Johannes
+**Coding und Design Basis:** Tobias, Johannes
 
-Startseite: Johannes(Teil Startseite Google Kalender und Forumsbeiträge)
+**Startseite:** Johannes
 
-Unterseiten Texte:
+**Unterseiten:**
  - moodle: Michael
  - uspace: Leonora
  - ufind: Leonora
  - webmail: Tobias
  - about us: Michael
 
-github-Management, Wiki: Manuel
+**github-Management, Wiki, PM Experiences, Contribution Guidelines:** Manuel
 
 
