@@ -4,7 +4,7 @@ Mit diesem Link kommst du zu unserer Webseite: https://leomaro.github.io/G1_PM_u
 
 ## Overall Use Case
 
-Lorem ipsum
+(Überblick über das Projekt bzw. Anwendung des Programms, ca. 300 Wörter)
 
 ## Arbeitsaufteilung
 
