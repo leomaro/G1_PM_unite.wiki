@@ -26,7 +26,7 @@ Nach einer Eingangsbesprechung über Discord und ersten Versuchen mit Github hab
 
 **Github-Management, Wiki, Contribution Guidelines, PM Experiences:** Manuel
 
-## Kanban Table (Projekt board)
+## Kanban Table (Project board)
 
 Wir haben mit einem simplen 'basic Kanban' Template gestartet, welches uns die Spalten 'To do', 'In progress' und 'Done' automatisch erstellt hat. Anschließend haben wir gemeinsam die verschiedenen Tasks erstellt und diese unter den Mitglieder aufgeteilt. 
 
