@@ -32,6 +32,6 @@ Wir haben mit einem simplen 'basic Kanban' Template gestartet, welches uns die S
 
 Später haben wir noch eine vierte Spalte 'Approved' hinzugefügt, um Tasks zu kategorisieren, welche nach ihrer Fertigstellung überprüft und abgenommen wurden. Zudem wurden die Tasks zwecks der Übersichtlichkeit einheitlich formatiert.
 
-Als Deadline haben wir uns nach unserer Eingangsbesprechung eine Woche Zeit gegeben um alle Tasks aus dem Bereichen 'To do' und 'In progress' abzuschließen, um sie gemeinsam beim nächsten Meeting kontrollieren zu können und noch genug Zeit für mögliche Änderungen bleibt.
+Als Deadline haben wir uns nach unserer Eingangsbesprechung eine Woche Zeit gegeben um alle Tasks aus den Bereichen 'To do' und 'In progress' abzuschließen, um sie gemeinsam beim nächsten Meeting kontrollieren zu können und noch genug Zeit für mögliche Änderungen bleibt.
 
 
