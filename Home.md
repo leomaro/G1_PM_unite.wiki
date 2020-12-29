@@ -17,6 +17,6 @@ Unterseiten Texte:
  - webmail: Tobias
  - about us: Michael
 
-Wiki: Manuel
+github-Management, Wiki: Manuel
 
 
