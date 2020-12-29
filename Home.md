@@ -8,9 +8,8 @@ Lorem ipsum
 
 ## Arbeitsaufteilung
 
-Nach einer Eingangsbesprechung über Discord und ersten Versuchen mit Github haben wir uns gemeinsam auf folgende Aufgabenverteilung geeinigt.
+Nach einer Eingangsbesprechung über Discord und ersten Versuchen mit Github haben wir uns gemeinsam auf folgende Aufgabenverteilung geeinigt:
 
-Die verschiedenen Aufgaben wurden wie folgt verteilt:
 
 **Grundlegendes Webseiten-Design (Bootstrap-Vorlage):** Gemeinsam
 
@@ -25,13 +24,13 @@ Die verschiedenen Aufgaben wurden wie folgt verteilt:
  - webmail: Tobias
  - about us: Michael
 
-**github-Management, Wiki, PM Experiences, Contribution Guidelines:** Manuel
+**Github-Management, Wiki, Contribution Guidelines, PM Experiences:** Manuel
 
 ## Kanban Table (Projekt board)
 
-Wir haben mit einem simplen 'basic Kanban' Template gestartet, welches uns die Spalten 'To do', 'In progress' und 'Done' automatisch erstellt hat.
+Wir haben mit einem simplen 'basic Kanban' Template gestartet, welches uns die Spalten 'To do', 'In progress' und 'Done' automatisch erstellt hat. Anschließend haben wir gemeinsam die verschiedenen Tasks erstellt und diese unter den Mitglieder aufgeteilt. 
 
-Später haben wir noch eine vierte Spalte 'Approved' hinzugefügt, um Tasks zu kategorisieren, welche nach ihrer Fertigstellung überprüft und abgenommen wurden.
+Später haben wir noch eine vierte Spalte 'Approved' hinzugefügt, um Tasks zu kategorisieren, welche nach ihrer Fertigstellung überprüft und abgenommen wurden. Zudem wurden die Tasks zwecks der Übersichtlichkeit einheitlich formatiert.
 
 Als Deadline haben wir uns nach unserer Eingangsbesprechung eine Woche Zeit gegeben um alle Tasks aus dem Bereichen 'To do' und 'In progress' abzuschließen, um sie gemeinsam beim nächsten Meeting kontrollieren zu können und noch genug Zeit für mögliche Änderungen bleibt.
 
