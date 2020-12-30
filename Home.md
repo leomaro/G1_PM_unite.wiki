@@ -15,7 +15,7 @@ Nach einer Eingangsbesprechung über Discord und ersten Versuchen mit Github hab
 
 **Coding Basis:** Tobias, Johannes
 
-**Startseite:** Johannes
+**Startseite, kurze Profilseite:** Johannes
 
 **Unterseiten:**
  - moodle: Michael
