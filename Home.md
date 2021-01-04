@@ -18,11 +18,11 @@ Nach einer Eingangsbesprechung über Discord und ersten Versuchen mit Github hab
 **Startseite, Profilseite:** Johannes
 
 **Unterseiten:**
- - moodle: Michael
- - uspace: Leonora
- - ufind: Leonora
- - webmail: Tobias
- - about us: Michael
+ - **moodle**: Michael
+ - **uspace**: Leonora
+ - **ufind**: Leonora
+ - **webmail**: Tobias
+ - **about us**: Michael
 
 **Github-Management, Coordinating Changes, Wiki, Contribution Guidelines, PM Experiences:** Manuel
 
