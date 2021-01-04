@@ -24,7 +24,7 @@ Nach einer Eingangsbesprechung über Discord und ersten Versuchen mit Github hab
  - webmail: Tobias
  - about us: Michael
 
-**Github-Management, Wiki, Contribution Guidelines, PM Experiences:** Manuel
+**Github-Management, Coordinating Changes, Wiki, Contribution Guidelines, PM Experiences:** Manuel
 
 ## Kanban Table (Project board)
 
