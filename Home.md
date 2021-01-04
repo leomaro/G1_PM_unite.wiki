@@ -13,7 +13,7 @@ Nach einer Eingangsbesprechung über Discord und ersten Versuchen mit Github hab
 
 **Grundlegendes Webseiten-Design (Bootstrap-Vorlage):** Gemeinsam
 
-**Coding Basis:** Tobias, Johannes
+**Coding Basis(CSS,HTML):** Tobias, Johannes
 
 **Startseite, Profilseite:** Johannes
 
