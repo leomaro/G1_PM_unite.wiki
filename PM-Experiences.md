@@ -1,5 +1,5 @@
 ## Wie habt ihr den dreifachen Aufwand empfunden?:
-- Projekt Management Einigungen,
+- Projekt Management Absprachen,
 - Dokumentation via GitHub,
 - Tatsächliche Implementierungen der Änderungen für die Webseite.
 
