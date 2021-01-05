@@ -5,7 +5,7 @@
 
 Glücklicherweise war der Arbeitsaufwand aufgrund der geringen Projektgröße recht überschaubar. Durch die rasche Einigung bei unserer ersten Besprechung auf die verschiedenen Tasks und die Personalzuweisung wusste jeder ziemlich genau was er/sie zu tun hatte. Dadurch konnten alle den vorgesehen Implementierungsprozess einhalten und ohne unnötige Komplikationen ihre Arbeit einreichen. Die Pull requests ermöglichten es den Code vor dem Merge zu kontrollieren und die Änderungen per Knopfdruck in den Main Branch zu übernehmen.  
 
-## War das managen von Issues und Änderungen eine Hilfe oder eine Barriere?
+## War das Managen von Issues und Änderungen eine Hilfe oder eine Barriere?
 Das Managen von Issues war ein hilfreiches Feature, da es ermöglicht hat, das jeder von uns auf Probleme aufmerksam machen konnte. Da alle sich aktiv an dem Projekt beteiligt haben, wurden die auftretenden Probleme meist schnell und effektiv behandelt und es wurden teilweise sogar noch zusätzliche Verbesserungen vorgenommen. 
 
 ## Hat euer Team vom GitHub-Setup (Projekt Wiki, Issues öffnen, Kanban-Table) profitiert? Warum oder warum nicht?
